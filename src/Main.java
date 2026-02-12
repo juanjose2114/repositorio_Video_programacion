@@ -7,4 +7,6 @@ void main() {
 
     System.out.println("creacion de una rama");
 
+    Profesor profesor = new Profesor();
+
 }
